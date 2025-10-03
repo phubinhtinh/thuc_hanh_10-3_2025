@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kiểm Tra Số Nguyên Tố</title>
+</head>
+<body>
+    <script>
+        function KiemTraSoNguyenTo(number){
+            if(number < 2){
+                return 0;
+            }
+            for(let i = 2 ;i <= Math.sqrt(number); i++){
+                if(number % i == 0){
+                    return 0;
+                }
+            }
+            return 1;
+        }
+
+        
+        for(let i = 2 ;i <= 100; i++){
+            if(KiemTraSoNguyenTo(i)){
+                console.log("Đây là số nguên tố: %d ",i);
+            }
+        }
+    </script>
+</body>
+</html>

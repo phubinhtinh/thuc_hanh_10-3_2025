@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Phan Tích Dữ Liệu</title>
+</head>
+<body>
+    <script>
+        let luutru = [
+            {ungCuVien: 'A', soPhieu: 50},
+            {ungCuVien: 'B', soPhieu: 90},
+            {ungCuVien: 'C', soPhieu: 80},
+            {ungCuVien: 'D', soPhieu: 70},
+            {ungCuVien: 'F', soPhieu: 60}
+        ]
+        let tongPhieu = 0;
+        for(let value of luutru){
+            tongPhieu += value["soPhieu"];
+            for(let key in value){
+                console.log(`${key} : ${value[key]}`);
+            }
+        }
+        console.log("Tổng Phiếu: " + tongPhieu);
+    </script>
+</body>
+</html>

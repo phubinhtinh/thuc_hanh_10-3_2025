@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tính Lãi Kép Ngân Hàng</title>
+</head>
+<body>
+    <script>
+        let soTienVayBanDau;
+        let year = 1;  
+        do{
+            soTienVayBanDau = Number(prompt("Số Tiền Vay Ban Đầu: "));
+        }while(soTienVayBanDau < 100 || soTienVayBanDau > 1000); // nếu nhập đúng sẽ thoát nhập sai sẽ nhập lại
+        
+        let soDu = soTienVayBanDau;
+        while(year < 10){
+            soDu = soDu * (1 + 0.05);
+            if(soDu > (soTienVayBanDau * 2)){
+                break;
+            }
+            else{
+    
+                console.log(`Số Dư Mỗi Năm: ${soDu}`);
+            }
+            year++;
+        }
+    </script>
+</body>
+</html>
